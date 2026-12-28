@@ -9,5 +9,8 @@ The website reads `cars.json` and opens the 3D files from here.
 | bugatti-tourbillon-v1.glb | [2026 Bugatti Tourbillon](https://sketchfab.com/3d-models/4f63f5a74611477989cefd9861b9784a) | Ddiaz Design | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | mclaren-w1-v1.glb | [2025 McLaren W1](https://sketchfab.com/3d-models/20f66734a3df4d449cab30c1effcc73d) | OUTPISTON | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | ferrari-f80-v1.glb | [Ferrari f80](https://sketchfab.com/3d-models/35addb4868e341f6a90e9ebe4f4aaab1) | kjxws | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| mercedes-amg-one-v1.glb | [2023 Mercedes-Benz AMG ONE](https://sketchfab.com/3d-models/0f75e0705a1f455585813859d901458a) | Ddiaz Design | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| lamborghini-fenomeno-v1.glb | [2026 Lamborghini Fenomeno](https://sketchfab.com/3d-models/db45bf0e116c49228f80e29b4790d323) | OUTPISTON | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| aston-martin-valkyrie-v1.glb | [Aston martin valkyrie](https://sketchfab.com/3d-models/f8a34830d25a4cfba38ae9694773a386) | Res1n | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 Changed for the website: scaled to real size, lights and rear wing separated, brake calipers prepared for other colors, files packed smaller. The changed files keep the licence in the table. CC BY-NC-SA means: no commercial use.

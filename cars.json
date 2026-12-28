@@ -95,6 +95,59 @@
         "name": "Yellow",
         "color": "#f5b400"
       }
+    },
+    "mercedes-amg-one": {
+      "file": "mercedes-amg-one-v1.glb",
+      "maker": "Ddiaz Design",
+      "page": "https://sketchfab.com/3d-models/0f75e0705a1f455585813859d901458a",
+      "paint": {
+        "name": "AMG silver",
+        "color": "#acb1b9"
+      },
+      "caliper": {
+        "name": "Orange",
+        "color": "#f79a3a"
+      }
+    },
+    "lamborghini-fenomeno-2025": {
+      "file": "lamborghini-fenomeno-v1.glb",
+      "maker": "OUTPISTON",
+      "page": "https://sketchfab.com/3d-models/db45bf0e116c49228f80e29b4790d323",
+      "paint": {
+        "name": "Lamborghini yellow",
+        "color": "#e0c000"
+      },
+      "caliper": {
+        "name": "Yellow",
+        "color": "#f5b400"
+      },
+      "doors": {
+        "pivot": [
+          0.9,
+          0.55,
+          0.5
+        ],
+        "axis": [
+          1,
+          0,
+          0.1
+        ],
+        "angle": 80,
+        "out": 0.12
+      }
+    },
+    "aston-martin-valkyrie-2021": {
+      "file": "aston-martin-valkyrie-v1.glb",
+      "maker": "Res1n",
+      "page": "https://sketchfab.com/3d-models/f8a34830d25a4cfba38ae9694773a386",
+      "paint": {
+        "name": "Aston Martin green",
+        "color": "#1c4a22"
+      },
+      "caliper": {
+        "name": "Green",
+        "color": "#37d41c"
+      }
     }
   }
 }
