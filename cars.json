@@ -5,18 +5,96 @@
       "maker": "Ddiaz Design",
       "page": "https://sketchfab.com/3d-models/9f9d82e405ca4382a1c9ff442f5862c2",
       "note": "It is the standard U9 with the red paint and the black stripe of the Xtreme.",
-      "paint": { "name": "Xtreme red", "color": "#a80a12" },
+      "paint": {
+        "name": "Xtreme red",
+        "color": "#a80a12"
+      },
       "stripe": "#0a0a0b",
-      "caliper": { "name": "Black", "color": "#1b1c1f" },
+      "caliper": {
+        "name": "Black",
+        "color": "#1b1c1f"
+      },
       "wing": true
     },
     "koenigsegg-jesko": {
       "file": "koenigsegg-jesko-attack-v1.glb",
       "maker": "Ddiaz Design",
       "page": "https://sketchfab.com/3d-models/18240b21b4d747c7b7e86a404c3a195a",
-      "paint": { "name": "Koenigsegg orange", "color": "#f04800" },
-      "caliper": { "name": "Orange", "color": "#ff4a0a" },
-      "wing": true
+      "paint": {
+        "name": "Koenigsegg orange",
+        "color": "#f04800"
+      },
+      "caliper": {
+        "name": "Orange",
+        "color": "#ff4a0a"
+      },
+      "wing": true,
+      "doors": {
+        "pivot": [
+          0.8,
+          0.55,
+          0.85
+        ],
+        "axis": [
+          1,
+          0,
+          0.12
+        ],
+        "angle": 72,
+        "out": 0.42
+      }
+    },
+    "bugatti-tourbillon-2026": {
+      "file": "bugatti-tourbillon-v1.glb",
+      "maker": "Ddiaz Design",
+      "page": "https://sketchfab.com/3d-models/4f63f5a74611477989cefd9861b9784a",
+      "paint": {
+        "name": "Bugatti blue",
+        "color": "#6fa9b8"
+      },
+      "caliper": {
+        "name": "Light blue",
+        "color": "#4f9fd0"
+      }
+    },
+    "mclaren-w1": {
+      "file": "mclaren-w1-v1.glb",
+      "maker": "OUTPISTON",
+      "page": "https://sketchfab.com/3d-models/20f66734a3df4d449cab30c1effcc73d",
+      "paint": {
+        "name": "McLaren orange",
+        "color": "#e85a00"
+      },
+      "caliper": {
+        "name": "Orange",
+        "color": "#ff4a0a"
+      },
+      "doors": {
+        "pivot": [
+          0.16,
+          1.12,
+          0.35
+        ],
+        "axis": [
+          0.28,
+          0.12,
+          1
+        ],
+        "angle": 66
+      }
+    },
+    "ferrari-f80": {
+      "file": "ferrari-f80-v1.glb",
+      "maker": "kjxws",
+      "page": "https://sketchfab.com/3d-models/35addb4868e341f6a90e9ebe4f4aaab1",
+      "paint": {
+        "name": "Ferrari red",
+        "color": "#b8000f"
+      },
+      "caliper": {
+        "name": "Yellow",
+        "color": "#f5b400"
+      }
     }
   }
 }
