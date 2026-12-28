@@ -19,4 +19,7 @@ The website reads `cars.json` and opens the 3D files from here.
 | range-rover-sport-v2.glb | [2023 Land Rover Range Rover Sport](https://sketchfab.com/3d-models/b68c443c8dae42359fb26a9282a3d572) | OUTPISTON | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | rolls-royce-wraith-v2.glb | [Rolls Royce Wraith](https://sketchfab.com/3d-models/1bdf60fd949049659c22d41afd80b300) | Blue3D | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
-Changed for the website: scaled to real size, lights, doors and rear wing separated, some paint and number plates changed, brake calipers prepared for other colors, files packed smaller. The changed files keep the licence in the table. CC BY-NC-SA and CC BY-NC mean: no commercial use.
+Changed for the website: scaled to real size, lights, doors, hood, trunk, mirrors, wipers, wheels and rear wing separated, simple engines and luggage tubs added where the original had none (U9, F80, AMG ONE, Fenomeno, Apollo Arrow, Audi, BMW, Range Rover, Rolls-Royce), tread added to the Valkyrie tires, some paint and number plates changed, brake calipers prepared for other colors, files packed smaller. The changed files keep the licence in the table. CC BY-NC-SA and CC BY-NC mean: no commercial use.
+
+
+The road: `road-day*.jpg` and `road-night*.jpg` are made from [Narrow Moonlit Road](https://polyhaven.com/a/narrow_moonlit_road) by Poly Haven (CC0, free for everybody). `road-asphalt-*.jpg` was made for this website.
