@@ -12,5 +12,8 @@ The website reads `cars.json` and opens the 3D files from here.
 | mercedes-amg-one-v1.glb | [2023 Mercedes-Benz AMG ONE](https://sketchfab.com/3d-models/0f75e0705a1f455585813859d901458a) | Ddiaz Design | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | lamborghini-fenomeno-v1.glb | [2026 Lamborghini Fenomeno](https://sketchfab.com/3d-models/db45bf0e116c49228f80e29b4790d323) | OUTPISTON | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | aston-martin-valkyrie-v1.glb | [Aston martin valkyrie](https://sketchfab.com/3d-models/f8a34830d25a4cfba38ae9694773a386) | Res1n | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| porsche-taycan-turbo-gt-v1.glb | [2025 Porsche Taycan Turbo GT Weissach Package](https://sketchfab.com/3d-models/4e1abafe7cf5413587a421377624ba08) | Ddiaz Design | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| apollo-arrow-v1.glb | [2016 Apollo Arrow](https://sketchfab.com/3d-models/21adcb1df600448595bfda7d23284dc5) | Ddiaz Design | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
+| audi-rs-e-tron-gt-v1.glb | [2022 Audi RS e-tron GT](https://sketchfab.com/3d-models/e5b032ec99bc44be9f31761c574fe4c2) | Ddiaz Design | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 
-Changed for the website: scaled to real size, lights and rear wing separated, brake calipers prepared for other colors, files packed smaller. The changed files keep the licence in the table. CC BY-NC-SA means: no commercial use.
+Changed for the website: scaled to real size, lights and rear wing separated, brake calipers prepared for other colors, files packed smaller. The changed files keep the licence in the table. CC BY-NC-SA and CC BY-NC mean: no commercial use.

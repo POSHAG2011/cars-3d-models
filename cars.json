@@ -148,6 +148,73 @@
         "name": "Green",
         "color": "#37d41c"
       }
+    },
+    "porsche-taycan-turbo-gt": {
+      "file": "porsche-taycan-turbo-gt-v1.glb",
+      "maker": "Ddiaz Design",
+      "page": "https://sketchfab.com/3d-models/4e1abafe7cf5413587a421377624ba08",
+      "paint": {
+        "name": "Porsche purple",
+        "color": "#45137c"
+      },
+      "caliper": {
+        "name": "Black",
+        "color": "#1b1c1f"
+      },
+      "wing": true,
+      "doors": {
+        "pivot": [
+          0.93,
+          0.6,
+          0.9
+        ],
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "angle": 62
+      }
+    },
+    "apollo-arrow-2016": {
+      "file": "apollo-arrow-v1.glb",
+      "maker": "Ddiaz Design",
+      "page": "https://sketchfab.com/3d-models/21adcb1df600448595bfda7d23284dc5",
+      "paint": {
+        "name": "Apollo orange",
+        "color": "#ff6a00"
+      },
+      "caliper": {
+        "name": "Red",
+        "color": "#c40d12"
+      }
+    },
+    "audi-rs-e-tron-gt-performance": {
+      "file": "audi-rs-e-tron-gt-v1.glb",
+      "maker": "Ddiaz Design",
+      "page": "https://sketchfab.com/3d-models/e5b032ec99bc44be9f31761c574fe4c2",
+      "note": "It shows the RS e-tron GT of 2022.",
+      "paint": {
+        "name": "Dark green",
+        "color": "#2f3b26"
+      },
+      "caliper": {
+        "name": "Red",
+        "color": "#c40d12"
+      },
+      "doors": {
+        "pivot": [
+          0.93,
+          0.6,
+          0.9
+        ],
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "angle": 62
+      }
     }
   }
 }
