@@ -15,8 +15,8 @@ The website reads `cars.json` and opens the 3D files from here.
 | porsche-taycan-turbo-gt-v2.glb | [2025 Porsche Taycan Turbo GT Weissach Package](https://sketchfab.com/3d-models/4e1abafe7cf5413587a421377624ba08) | Ddiaz Design | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | apollo-arrow-v2.glb | [2016 Apollo Arrow](https://sketchfab.com/3d-models/21adcb1df600448595bfda7d23284dc5) | Ddiaz Design | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) |
 | audi-rs-e-tron-gt-v2.glb | [2022 Audi RS e-tron GT](https://sketchfab.com/3d-models/e5b032ec99bc44be9f31761c574fe4c2) | Ddiaz Design | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| bmw-i7-v1.glb | [2023 BMW i7](https://sketchfab.com/3d-models/e5454f274c4f44fa84e274c2583d7f5c) | tonielpro520 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| range-rover-sport-v1.glb | [2023 Land Rover Range Rover Sport](https://sketchfab.com/3d-models/b68c443c8dae42359fb26a9282a3d572) | OUTPISTON | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-| rolls-royce-wraith-v1.glb | [Rolls Royce Wraith](https://sketchfab.com/3d-models/1bdf60fd949049659c22d41afd80b300) | Blue3D | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| bmw-i7-v2.glb | [2023 BMW i7](https://sketchfab.com/3d-models/e5454f274c4f44fa84e274c2583d7f5c) | tonielpro520 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| range-rover-sport-v2.glb | [2023 Land Rover Range Rover Sport](https://sketchfab.com/3d-models/b68c443c8dae42359fb26a9282a3d572) | OUTPISTON | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| rolls-royce-wraith-v2.glb | [Rolls Royce Wraith](https://sketchfab.com/3d-models/1bdf60fd949049659c22d41afd80b300) | Blue3D | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 Changed for the website: scaled to real size, lights, doors and rear wing separated, some paint and number plates changed, brake calipers prepared for other colors, files packed smaller. The changed files keep the licence in the table. CC BY-NC-SA and CC BY-NC mean: no commercial use.
