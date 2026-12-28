@@ -1,7 +1,7 @@
 {
   "cars": {
     "byd-yangwang-u9-xtreme": {
-      "file": "yangwang-u9-xtreme-v1.glb",
+      "file": "yangwang-u9-xtreme-v2.glb",
       "maker": "Ddiaz Design",
       "page": "https://sketchfab.com/3d-models/9f9d82e405ca4382a1c9ff442f5862c2",
       "note": "It is the standard U9 with the red paint and the black stripe of the Xtreme.",
@@ -17,7 +17,7 @@
       "wing": true
     },
     "koenigsegg-jesko": {
-      "file": "koenigsegg-jesko-attack-v1.glb",
+      "file": "koenigsegg-jesko-attack-v2.glb",
       "maker": "Ddiaz Design",
       "page": "https://sketchfab.com/3d-models/18240b21b4d747c7b7e86a404c3a195a",
       "paint": {
@@ -45,7 +45,7 @@
       }
     },
     "bugatti-tourbillon-2026": {
-      "file": "bugatti-tourbillon-v1.glb",
+      "file": "bugatti-tourbillon-v2.glb",
       "maker": "Ddiaz Design",
       "page": "https://sketchfab.com/3d-models/4f63f5a74611477989cefd9861b9784a",
       "paint": {
@@ -58,7 +58,7 @@
       }
     },
     "mclaren-w1": {
-      "file": "mclaren-w1-v1.glb",
+      "file": "mclaren-w1-v2.glb",
       "maker": "OUTPISTON",
       "page": "https://sketchfab.com/3d-models/20f66734a3df4d449cab30c1effcc73d",
       "paint": {
@@ -84,7 +84,7 @@
       }
     },
     "ferrari-f80": {
-      "file": "ferrari-f80-v1.glb",
+      "file": "ferrari-f80-v2.glb",
       "maker": "kjxws",
       "page": "https://sketchfab.com/3d-models/35addb4868e341f6a90e9ebe4f4aaab1",
       "paint": {
@@ -97,7 +97,7 @@
       }
     },
     "mercedes-amg-one": {
-      "file": "mercedes-amg-one-v1.glb",
+      "file": "mercedes-amg-one-v2.glb",
       "maker": "Ddiaz Design",
       "page": "https://sketchfab.com/3d-models/0f75e0705a1f455585813859d901458a",
       "paint": {
@@ -110,7 +110,7 @@
       }
     },
     "lamborghini-fenomeno-2025": {
-      "file": "lamborghini-fenomeno-v1.glb",
+      "file": "lamborghini-fenomeno-v2.glb",
       "maker": "OUTPISTON",
       "page": "https://sketchfab.com/3d-models/db45bf0e116c49228f80e29b4790d323",
       "paint": {
@@ -137,7 +137,7 @@
       }
     },
     "aston-martin-valkyrie-2021": {
-      "file": "aston-martin-valkyrie-v1.glb",
+      "file": "aston-martin-valkyrie-v2.glb",
       "maker": "Res1n",
       "page": "https://sketchfab.com/3d-models/f8a34830d25a4cfba38ae9694773a386",
       "paint": {
@@ -150,7 +150,7 @@
       }
     },
     "porsche-taycan-turbo-gt": {
-      "file": "porsche-taycan-turbo-gt-v1.glb",
+      "file": "porsche-taycan-turbo-gt-v2.glb",
       "maker": "Ddiaz Design",
       "page": "https://sketchfab.com/3d-models/4e1abafe7cf5413587a421377624ba08",
       "paint": {
@@ -177,7 +177,7 @@
       }
     },
     "apollo-arrow-2016": {
-      "file": "apollo-arrow-v1.glb",
+      "file": "apollo-arrow-v2.glb",
       "maker": "Ddiaz Design",
       "page": "https://sketchfab.com/3d-models/21adcb1df600448595bfda7d23284dc5",
       "paint": {
@@ -190,7 +190,7 @@
       }
     },
     "audi-rs-e-tron-gt-performance": {
-      "file": "audi-rs-e-tron-gt-v1.glb",
+      "file": "audi-rs-e-tron-gt-v2.glb",
       "maker": "Ddiaz Design",
       "page": "https://sketchfab.com/3d-models/e5b032ec99bc44be9f31761c574fe4c2",
       "note": "It shows the RS e-tron GT of 2022.",
@@ -214,6 +214,60 @@
           0
         ],
         "angle": 62
+      }
+    },
+    "bmw-i7-m70": {
+      "file": "bmw-i7-v1.glb",
+      "maker": "tonielpro520",
+      "page": "https://sketchfab.com/3d-models/e5454f274c4f44fa84e274c2583d7f5c",
+      "note": "It shows the i7 xDrive60 of 2023.",
+      "paint": {
+        "name": "BMW dark blue",
+        "color": "#262a38"
+      },
+      "caliper": {
+        "name": "Black",
+        "color": "#1b1c1f"
+      },
+      "doors": {
+        "pivot": [
+          0.93,
+          0.6,
+          1.05
+        ],
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "angle": 62
+      }
+    },
+    "land-rover-range-rover-sport-sv-2024": {
+      "file": "range-rover-sport-v1.glb",
+      "maker": "OUTPISTON",
+      "page": "https://sketchfab.com/3d-models/b68c443c8dae42359fb26a9282a3d572",
+      "note": "It shows the standard Range Rover Sport of 2023.",
+      "paint": {
+        "name": "Bronze",
+        "color": "#776f66"
+      },
+      "caliper": {
+        "name": "Black",
+        "color": "#1b1c1f"
+      }
+    },
+    "rolls-royce-wraith-2013": {
+      "file": "rolls-royce-wraith-v1.glb",
+      "maker": "Blue3D",
+      "page": "https://sketchfab.com/3d-models/1bdf60fd949049659c22d41afd80b300",
+      "paint": {
+        "name": "Rolls-Royce grey",
+        "color": "#606266"
+      },
+      "caliper": {
+        "name": "Black",
+        "color": "#1b1c1f"
       }
     }
   }
