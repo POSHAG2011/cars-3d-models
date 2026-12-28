@@ -1,0 +1,22 @@
+{
+  "cars": {
+    "byd-yangwang-u9-xtreme": {
+      "file": "yangwang-u9-xtreme-v1.glb",
+      "maker": "Ddiaz Design",
+      "page": "https://sketchfab.com/3d-models/9f9d82e405ca4382a1c9ff442f5862c2",
+      "note": "It is the standard U9 with the red paint and the black stripe of the Xtreme.",
+      "paint": { "name": "Xtreme red", "color": "#a80a12" },
+      "stripe": "#0a0a0b",
+      "caliper": { "name": "Black", "color": "#1b1c1f" },
+      "wing": true
+    },
+    "koenigsegg-jesko": {
+      "file": "koenigsegg-jesko-attack-v1.glb",
+      "maker": "Ddiaz Design",
+      "page": "https://sketchfab.com/3d-models/18240b21b4d747c7b7e86a404c3a195a",
+      "paint": { "name": "Koenigsegg orange", "color": "#f04800" },
+      "caliper": { "name": "Orange", "color": "#ff4a0a" },
+      "wing": true
+    }
+  }
+}
